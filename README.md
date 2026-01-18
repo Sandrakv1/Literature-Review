@@ -1,2 +1,2 @@
 # Literature-Review
-Literature Review on Frequency Domain Watermarking Techniques 
+A Literature Review on Frequency Domain Watermarking Techniques 
